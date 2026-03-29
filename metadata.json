@@ -1,0 +1,9 @@
+{
+  "name": "ET AI Concierge",
+  "description": "A premium, single-page AI Concierge web application for The Economic Times. Maps users to the right ET products, financial tools, and partner services through a smart conversation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
